@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game da ana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <h1>o nome do jogo - ana</h1>
+            <div class="controls">
+                <button id="btnRestard" class="btn">reiniciar</button>
+                <div class="bar">pontuação: <span id="score">0</span></div>
+            </div>
+        </header>
+        <div class="game-card">
+            <canvas id="gameCanvas" width="1100" height="620"></canvas>
+            <div class="hud">
+                <div class="left">
+                    <div class="bar">Vida: <span id="hp">100</span></div>
+                    <div class="bar">Wave<span id="wave"></span></div>
+                </div>
+                <div class="right">
+                    <div class="bar">Pontuação: <span id="best">0</span></div>
+                </div>
+            </div>
+            <div class="help"> Controles <b>WASD</b> Mover + <b>Mouse</b> Mira + <b>Mouse</b>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
